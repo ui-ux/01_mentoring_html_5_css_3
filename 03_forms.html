@@ -2,7 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>forms</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms</title>
   </head>
   <body>
     <form action="">
@@ -13,8 +15,8 @@
       <br />
       <p>
         <!--
-            email - браузер проводит валидацию корректности введенного email адреса. 
-        -->
+          email - the browser validates the correctness of the entered email address
+      -->
         <label>
           E-mail
           <input type="email" required="required" name="email" title="email" />
@@ -22,10 +24,10 @@
       </p>
       <p>
         <!--
-            url - браузер проводит валидацию корректности введенного адреса.
-        -->
+          url - the browser validates the correctness of the entered address
+      -->
         <label>
-          Сайт
+          Website
           <input
             type="url"
             required="required"
@@ -35,10 +37,10 @@
       </p>
       <p>
         <!--
-            tel - мобильный браузер будет отображать экранную клавиатуру с цифрами
-        -->
+          tel - mobile browser will display an on-screen keyboard with numbers
+      -->
         <label>
-          Телефон
+          phone
           <input type="tel" required="required" name="phone"
         /></label>
       </p>
@@ -66,16 +68,16 @@
       </p>
       <p>
         <label>
-          Цвет шрифта
+          Font color
           <input type="color" />
         </label>
       </p>
       <p>
         <label>
           <!-- 
-                Атрибут autofocus определяет элемент управления, который получит фокус, когда загрузится страница 
-                placeholder используется для того что бы определить подсказку отображаемую в поле ввода до того как пользователь начнет вводить текст
-            -->
+              Атрибут autofocus - defines the control that will receive focus when the page is loaded placeholder
+               is used to define the tooltip displayed in the input field before the user starts typing
+          -->
           <input type="text" placeholder="autofocus" autofocus="autofocus" />
         </label>
       </p>
@@ -83,18 +85,20 @@
       <p>
         <label>
           password
-          <!-- autocomplete="off" - атрибут используется для того, чтобы браузер не сохранял данные введенные в поле ввода, для обеспечения безопасности для критических данных.  -->
+          <!-- autocomplete="off" - the attribute is used to prevent the browser from saving the data entered in the input field,
+             to provide security for critical data.
+            -->
           <input type="password" autocomplete="off"
         /></label>
       </p>
 
       <p>
         <label>
-          Телефон
+          phone - pattern
           <!-- 
-                Атрибут pattern позволяет указать регулярное выражения с помощью, которого будут производиться валидация данных 
-                значение введенное в атрибут title будет использоваться для подсказки если пользователь допустит ошибку.
-            -->
+              Атрибут pattern - allows you to specify a regular expression with which the data will be validated.
+               The value entered in the title attribute will be used as a hint if the user makes a mistake.
+          -->
           <input
             type="tel"
             name="phone"

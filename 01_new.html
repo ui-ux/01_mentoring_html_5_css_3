@@ -5,64 +5,61 @@
     <style></style>
     <script></script>
     
-    mark — новый элемент в HTML5
-    abbr - указывает, что последовательность символов является аббревиатурой
-    hidden скрывает содержимое элемента от просмотра но оставляет возможность получать данные с помощью сценариев
+    mark is a new element in HTML5
+    abbr - indicates that the character sequence is an abbreviation
+    hidden hides the element's content from view but leaves the ability to retrieve data via scripts
     
 -->
 
-
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>new html_5</title>
-    
-</head>
-<body>
+  </head>
+  <body>
     <div>
-        <mark>HTML 5</mark>
+      <mark>HTML 5</mark>
     </div>
-    <br>
+    <br />
     <div>
-        <abbr title="hyper text markup language">
-            HTML 5
-        </abbr>
+      <abbr title="hyper text markup language"> HTML 5 </abbr>
     </div>
-    <br>
+    <br />
     <div>
-        <!-- <a> - оборачивает несколько элементов -->
-        <a href="#">
-            <h1>HTML5</h1>
-            <img src="img/apple-m.jpg" />
-        </a>
+      <!-- <a> - wraps multiple elements -->
+      <a href="#">
+        <h1>HTML5</h1>
+        <img src="img/apple-m.jpg" />
+      </a>
     </div>
-    <br>
+    <br />
     <div>
-        <!-- 
-            start устанавливает номер, с которого будет начинаться список
+      <!-- 
+            start - sets the number at which the list will start
         -->
-        <ol start="3">
-            <li>text 1</li>
-            <li>text 2</li>
-            <li>text 3</li>
-        </ol>
+      <ol start="3">
+        <li>text 1</li>
+        <li>text 2</li>
+        <li>text 3</li>
+      </ol>
 
-        <!--
-            reversed применяется для управления нумерацией упорядоченных 
-            списков и отображает список в обратном порядке
+      <!--
+            reversed - used to control the numbering of ordered lists and display the list in reverse order
         -->
-        <ol reversed>
-            <!-- Не работает в IE-->
-            <li>text 1</li>
-            <li>text 2</li>
-            <li>text 3</li>
-        </ol>
+      <ol reversed>
+        <!-- Doesn't work in IE -->
+        <li>text 1</li>
+        <li>text 2</li>
+        <li>text 3</li>
+      </ol>
     </div>
-    <br>
+    <br />
     <div>
-        hidden="hidden"
-        <div hidden="hidden">Текст, который не отобразится</div>
+      hidden="hidden"
+      <div hidden="hidden">Text not displayed</div>
     </div>
-</body>
+  </body>
 </html>
